@@ -21,7 +21,7 @@
 - 🎓 2nd year BTech, specializing in **Cloud Computing**
 - 🌱 Currently practising **Data Structures & Algorithms in Java**
 - 🤝 Learning **open source** and how to contribute
-- 🎯 Preparing for **Outreachy**
+  
 
 ## 📌 What I'm Working On
 
