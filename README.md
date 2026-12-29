@@ -23,9 +23,9 @@
 - 🤝 Learning **open source** and how to contribute
   
 
-## 📌 What I'm Working On
+## 🌟 Open Source
 
-- 🔧 Opened a pull request to [**SasanLabs/VulnerableApp**](https://github.com/SasanLabs/VulnerableApp/pull/1069)
+- 🔧 Merged my first open source pull request in [SasanLabs/VulnerableApp](https://github.com/SasanLabs/VulnerableApp/pull/1069)
 
 ## 📊 GitHub Activity
 
